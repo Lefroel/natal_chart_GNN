@@ -5,8 +5,8 @@ astrological natal charts. Planets are nodes, aspects are edges.
 
 ## Data
 Charts sourced from [Astrodienst Astro-DataBank](https://www.astro.com/astro-databank/).
-Due to licensing, the raw CSV is not included. Place `natal_charts_aa_complete.csv`
-in the project root before running.
+Due to licensing, the full raw CSV is not included. The `natal_charts_aa_complete.csv`
+in this repository is an example containing only one entry.
 
 ## Installation
 pip install -r requirements.txt
